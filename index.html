@@ -7,224 +7,408 @@
   <meta name="description" content="Kimi Yang，全栈工程师（偏前端）。Vue 3 / TypeScript / Spring Boot，中后台、可视化与移动端交付。">
   <meta name="author" content="Kimi Yang">
   <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#F2EDE4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Noto+Sans+SC:wght@400;500;650&family=Noto+Serif+SC:wght@500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
-  <div class="wrap">
-    <header class="site">
-      <a class="brand" href="#top">Kimi Yang</a>
-      <nav aria-label="页面章节">
-        <a href="#cases">案例</a>
-        <a href="#experience">经历</a>
-        <a href="#stack">技术栈</a>
+
+  <header class="masthead" id="top">
+    <div class="masthead__inner">
+      <a class="mark" href="#top" aria-label="Kimi Yang">
+        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <rect x="1.25" y="1.25" width="19.5" height="19.5" fill="none" stroke="currentColor" stroke-width="1.25"/>
+          <path d="M7 6v10h1.7V12.2L14.6 16H16.8l-5.4-4.2L16.6 6h-2.1l-5.8 4.5V6H7Z" fill="currentColor"/>
+        </svg>
+        <span>Kimi Yang</span>
+      </a>
+      <nav class="nav" aria-label="页面章节">
+        <a href="#approach" data-nav>方法</a>
+        <a href="#cases" data-nav>案例</a>
+        <a href="#experience" data-nav>经历</a>
+        <a href="#stack" data-nav>技术栈</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main id="main">
-      <section class="hero" id="top">
-        <h1>Kimi Yang</h1>
-        <p class="role">全栈工程师（偏前端） · kimi.yang · 目前在看远程前端 / 全栈机会</p>
-        <p class="lead">6 年 Web 研发经验。前端覆盖 Vue 3 / React / TypeScript，做得多的是中后台、数据可视化和活动型 H5；后端可以独立完成 Spring Boot 服务、接口和数据层，把一个需求从澄清做到上线。</p>
-        <p class="lead">我比较在意两件事：方案能不能在并发、弱网或大数据量下站得住，以及改动会不会在发版时被回归门禁拦住。</p>
-        <div class="actions">
-          <a class="btn" href="https://github.com/462937186">GitHub</a>
-          <a class="btn btn-ghost" href="#cases">看项目案例</a>
+  <main id="main">
+    <section class="hero" id="intro" aria-labelledby="hero-name">
+      <div class="hero__grid">
+        <div class="hero__identity">
+          <p class="eyebrow">Portfolio / 2026</p>
+          <h1 id="hero-name">
+            <span class="hero__given">Kimi</span>
+            <span class="hero__family">Yang</span>
+          </h1>
+          <p class="hero__role">全栈工程师（偏前端） · kimi.yang</p>
+          <p class="hero__status">目前在看远程前端 / 全栈机会</p>
         </div>
-      </section>
+        <div class="hero__lede">
+          <p>6 年 Web 研发经验。前端覆盖 Vue 3 / React / TypeScript，做得多的是中后台、数据可视化和活动型 H5；后端可以独立完成 Spring Boot 服务、接口和数据层，把一个需求从澄清做到上线。</p>
+          <p>我比较在意两件事：方案能不能在并发、弱网或大数据量下站得住，以及改动会不会在发版时被回归门禁拦住。</p>
+        </div>
+      </div>
+      <div class="hero__index">
+        <a class="hero__index-link" href="https://github.com/462937186">
+          <span class="hero__index-key">01</span>
+          <span class="hero__index-label">GitHub</span>
+          <span class="hero__index-val">github.com/462937186</span>
+        </a>
+        <a class="hero__index-link" href="#cases">
+          <span class="hero__index-key">02</span>
+          <span class="hero__index-label">案例</span>
+          <span class="hero__index-val">五个脱敏项目</span>
+        </a>
+        <a class="hero__index-link" href="#experience">
+          <span class="hero__index-key">03</span>
+          <span class="hero__index-label">经历</span>
+          <span class="hero__index-val">2018 — 至今</span>
+        </a>
+      </div>
+    </section>
 
-      <section id="approach">
-        <h2>我怎么做交付</h2>
+    <section class="band band--ink" id="approach" data-reveal>
+      <div class="band__inner">
+        <header class="sec-head sec-head--on-ink">
+          <p class="sec-kicker">01</p>
+          <h2>我怎么做交付</h2>
+        </header>
         <dl class="principles">
-          <div>
-            <dt>能闭环</dt>
+          <div class="principle">
+            <dt><span>01</span>能闭环</dt>
             <dd>不只写页面。需要的时候会自己定接口、拆模块、写 Spring Boot 服务，并跟进上线后的问题。</dd>
           </div>
-          <div>
-            <dt>先把主路径守住</dt>
+          <div class="principle">
+            <dt><span>02</span>先把主路径守住</dt>
             <dd>关键业务会用 Playwright 覆盖完整链路，作为发版回归门禁，而不是只靠手工点一遍。</dd>
           </div>
-          <div>
-            <dt>把容易出错的地方设计进系统里</dt>
+          <div class="principle">
+            <dt><span>03</span>把容易出错的地方设计进系统里</dt>
             <dd>并发写入做状态机和幂等，关页上报用 <code>sendBeacon</code> 兜底，生产数据变更走审批和预检，而不是事后补救。</dd>
           </div>
-          <div>
-            <dt>给协作留余地</dt>
+          <div class="principle">
+            <dt><span>04</span>给协作留余地</dt>
             <dd>公共组件、脚手架和接入文档我会主动补，减少下一轮需求在工程上的重复建设。</dd>
           </div>
         </dl>
-      </section>
+      </div>
+    </section>
 
-      <section id="cases">
+    <section class="section" id="cases">
+      <header class="sec-head" data-reveal>
+        <p class="sec-kicker">02</p>
         <h2>项目案例</h2>
-        <p>以下案例均来自我实际负责过的工作，公开稿隐去了公司与客户名称。完整演示因代码不便开源，面试时可以配合脱敏讲解。</p>
-        <ol class="toc">
-          <li><a href="#case-sample">样品申领与发放管理平台 <span>全栈 · 2024.11 至今</span></a></li>
-          <li><a href="#case-change">数据变更治理平台 <span>独立交付 · 2026.07 至今</span></a></li>
-          <li><a href="#case-sdk">双端埋点 SDK 与分析后台 <span>SDK 从 0 到 1</span></a></li>
-          <li><a href="#case-h5">活动型 H5（礼品申领） <span>前端负责 · 2024.11–2026.02</span></a></li>
-          <li><a href="#case-bi">数据可视化中台 <span>前端负责 / 核心开发</span></a></li>
-        </ol>
+        <p class="sec-lede">以下案例均来自我实际负责过的工作，公开稿隐去了公司与客户名称。完整演示因代码不便开源，面试时可以配合脱敏讲解。</p>
+      </header>
 
-        <article class="case" id="case-sample">
-          <h3>1. 样品申领与发放管理平台</h3>
-          <div class="meta">
-            <span>2024.11 至今</span>
-            <span>全栈开发（后端 + 前端负责人）</span>
-          </div>
-          <div class="stack">
-            <span>Java 17</span><span>Spring Boot</span><span>MyBatis-Plus</span><span>Flowable</span><span>MySQL</span><span>Redis</span>
-            <span>Vue 3</span><span>Vite</span><span>TypeScript</span><span>Element Plus</span><span>Playwright</span>
-          </div>
-          <h4>问题</h4>
-          <p>这是一套企业里用的申领和发放系统。业务上不是「填一张单就结束」：申请要走多级审批，通过后还要按维度自动拆成子任务，再把结果交给下游系统执行，并把状态写回来。流程一长，就很容易靠人在系统外再操作一次。高峰期还会出现集中并发写入——同一批资源被同时占用时，如果只靠普通更新，就会出现重复提交或状态错乱。</p>
-          <h4>我做了什么</h4>
-          <p>我负责这套系统的前端和后端，覆盖需求澄清、方案设计、编码联调到上线维护。</p>
-          <p>在流程侧，我用 Flowable 落地多级审批、动态候选人和按维度自动拆分子任务。审批通过后，系统异步回调下游并回写状态，而不是再安排一层人工确认。这样端到端的路径更短，也减少了「系统里通过了、外面还要再点一次」的情况。</p>
-          <p>在并发侧，我把资源生命周期做成「占用 → 确认 → 释放」状态机。抢占时用 Redis 分布式锁，数据库层再用乐观锁兜底；关键写接口保证幂等。两层锁不是为了看起来完整，而是因为只靠缓存锁会在进程重启或锁过期时露出空隙，只靠数据库又很难挡住高峰时的同时提交。</p>
-          <p>在质量和可观测性上，我用 Playwright 覆盖「发起 → 拆分 → 审批 → 下游回写」这条主链路，把它当作每次发版的回归门禁。同时基于 Flowable 的历史任务耗时，统计各节点平均办理时长，让流程效率可以按节点看，而不是只知道「好像变快了」。</p>
-          <div class="highlight">
-            <p>希望被看到的，不是「会用 Flowable」，而是能把审批、拆任务、下游回写和并发写入放在同一套状态约定里，并且用自动化门禁守住这条主路径。</p>
-          </div>
-        </article>
+      <ol class="case-toc" data-reveal>
+        <li><a href="#case-sample"><span>01</span>样品申领与发放管理平台<em>全栈 · 2024.11 至今</em></a></li>
+        <li><a href="#case-change"><span>02</span>数据变更治理平台<em>独立交付 · 2026.07 至今</em></a></li>
+        <li><a href="#case-sdk"><span>03</span>双端埋点 SDK 与分析后台<em>SDK 从 0 到 1</em></a></li>
+        <li><a href="#case-h5"><span>04</span>活动型 H5（礼品申领）<em>前端负责 · 2024.11–2026.02</em></a></li>
+        <li><a href="#case-bi"><span>05</span>数据可视化中台<em>前端负责 / 核心开发</em></a></li>
+      </ol>
 
-        <article class="case" id="case-change">
-          <h3>2. 数据变更治理平台</h3>
-          <div class="meta">
-            <span>2026.07 至今</span>
-            <span>全栈开发（独立交付）</span>
+      <article class="spread" id="case-sample" data-reveal>
+        <div class="spread__top">
+          <p class="spread__no" aria-hidden="true">01</p>
+          <div class="spread__titleblock">
+            <h3>样品申领与发放管理平台</h3>
+            <p class="spread__meta"><time>2024.11 至今</time><span>全栈开发（后端 + 前端负责人）</span></p>
+            <ul class="tags" aria-label="技术栈">
+              <li>Java 17</li><li>Spring Boot</li><li>MyBatis-Plus</li><li>Flowable</li><li>MySQL</li><li>Redis</li>
+              <li>Vue 3</li><li>Vite</li><li>TypeScript</li><li>Element Plus</li><li>Playwright</li>
+            </ul>
           </div>
-          <div class="stack">
-            <span>Java 17</span><span>Spring Boot</span><span>MyBatis-Plus</span><span>Flowable</span><span>MySQL</span><span>Redis</span>
-            <span>Vue 3</span><span>Vite</span><span>TypeScript</span><span>Tailwind CSS</span>
+          <figure class="motif" aria-hidden="true">
+            <svg viewBox="0 0 220 140" fill="none">
+              <path d="M28 70h40M68 70h40M108 70h40M148 70h44" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
+              <circle cx="28" cy="70" r="14" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="68" cy="70" r="14" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="108" cy="70" r="14" stroke="#C93B1D" stroke-width="1.6"/>
+              <circle cx="148" cy="70" r="14" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="192" cy="70" r="14" stroke="currentColor" stroke-width="1.4"/>
+              <text x="28" y="74" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="currentColor">占</text>
+              <text x="68" y="74" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="currentColor">锁</text>
+              <text x="108" y="74" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#C93B1D">确</text>
+              <text x="148" y="74" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="currentColor">回</text>
+              <text x="192" y="74" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="currentColor">释</text>
+              <path d="M40 56l-4-8h-8M56 84l4 8h8" stroke="currentColor" stroke-width="1" opacity=".45"/>
+              <rect x="84" y="22" width="52" height="18" rx="2" stroke="currentColor" stroke-width="1.1" opacity=".5"/>
+              <text x="110" y="34" text-anchor="middle" font-size="8" font-family="IBM Plex Mono, monospace" fill="currentColor">idempotent</text>
+            </svg>
+            <figcaption>状态机 · 分布式锁 · 幂等</figcaption>
+          </figure>
+        </div>
+        <div class="spread__cols">
+          <div>
+            <h4>问题</h4>
+            <p>这是一套企业里用的申领和发放系统。业务上不是「填一张单就结束」：申请要走多级审批，通过后还要按维度自动拆成子任务，再把结果交给下游系统执行，并把状态写回来。流程一长，就很容易靠人在系统外再操作一次。高峰期还会出现集中并发写入——同一批资源被同时占用时，如果只靠普通更新，就会出现重复提交或状态错乱。</p>
           </div>
-          <h4>问题</h4>
-          <p>生产库如果允许人直连改数据，出了问题很难追溯，也很难回滚。需要一套管控平台，让变更走完整的「申请、多级审批、受控执行、失败回滚、全链路审计」，把危险操作挡在执行之前。</p>
-          <h4>我做了什么</h4>
-          <p>我从 0 到 1 独立完成库表设计、RBAC、后端 API 和管理台，并上线了首版。</p>
-          <p>执行必须在 Flowable 审批通过之后才能发生。执行前会做 SQL 预检：拦截危险语句，并检查影响行数是否超过阈值。执行过程用 Redis 加执行锁，防止同一变更被重复跑。如果执行失败，会关联事先准备的回滚脚本。整条链路留痕，并且可以按条件检索审计记录。</p>
-          <p>和样品申领平台相比，这里同样用到了工作流，但重点不同：前者解决的是业务流转和并发占用，后者解决的是「谁能改生产数据、改了什么、失败了如何收回去」。</p>
-          <div class="highlight">
-            <p>希望被看到的，是能独立把一个有安全边界的管控系统做完并上线，而不是只做审批流的界面。</p>
+          <div>
+            <h4>我做了什么</h4>
+            <p>我负责这套系统的前端和后端，覆盖需求澄清、方案设计、编码联调到上线维护。</p>
+            <p>在流程侧，我用 Flowable 落地多级审批、动态候选人和按维度自动拆分子任务。审批通过后，系统异步回调下游并回写状态，而不是再安排一层人工确认。这样端到端的路径更短，也减少了「系统里通过了、外面还要再点一次」的情况。</p>
+            <p>在并发侧，我把资源生命周期做成「占用 → 确认 → 释放」状态机。抢占时用 Redis 分布式锁，数据库层再用乐观锁兜底；关键写接口保证幂等。两层锁不是为了看起来完整，而是因为只靠缓存锁会在进程重启或锁过期时露出空隙，只靠数据库又很难挡住高峰时的同时提交。</p>
+            <p>在质量和可观测性上，我用 Playwright 覆盖「发起 → 拆分 → 审批 → 下游回写」这条主链路，把它当作每次发版的回归门禁。同时基于 Flowable 的历史任务耗时，统计各节点平均办理时长，让流程效率可以按节点看，而不是只知道「好像变快了」。</p>
           </div>
-        </article>
+        </div>
+        <aside class="spread__note">
+          <p>希望被看到的，不是「会用 Flowable」，而是能把审批、拆任务、下游回写和并发写入放在同一套状态约定里，并且用自动化门禁守住这条主路径。</p>
+        </aside>
+      </article>
 
-        <article class="case" id="case-sdk">
-          <h3>3. 双端埋点 SDK 与分析后台</h3>
-          <div class="meta">
-            <span>前端开发（SDK 负责人），从 0 到 1</span>
+      <article class="spread" id="case-change" data-reveal>
+        <div class="spread__top">
+          <p class="spread__no" aria-hidden="true">02</p>
+          <div class="spread__titleblock">
+            <h3>数据变更治理平台</h3>
+            <p class="spread__meta"><time>2026.07 至今</time><span>全栈开发（独立交付）</span></p>
+            <ul class="tags" aria-label="技术栈">
+              <li>Java 17</li><li>Spring Boot</li><li>MyBatis-Plus</li><li>Flowable</li><li>MySQL</li><li>Redis</li>
+              <li>Vue 3</li><li>Vite</li><li>TypeScript</li><li>Tailwind CSS</li>
+            </ul>
           </div>
-          <div class="stack">
-            <span>Rollup</span><span>Jest</span><span>Vue 2</span><span>Vue 3</span><span>React</span>
+          <figure class="motif" aria-hidden="true">
+            <svg viewBox="0 0 220 140" fill="none">
+              <rect x="24" y="28" width="120" height="84" rx="3" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M36 48h96M36 64h72M36 80h88M36 96h56" stroke="currentColor" stroke-width="1.1" opacity=".55"/>
+              <path d="M36 48h40" stroke="#C93B1D" stroke-width="1.4"/>
+              <rect x="156" y="40" width="40" height="60" rx="2" stroke="currentColor" stroke-width="1.2"/>
+              <path d="M166 58h20M166 70h20M166 82h12" stroke="currentColor" stroke-width="1" opacity=".5"/>
+              <circle cx="176" cy="50" r="5" stroke="#C93B1D" stroke-width="1.3"/>
+              <path d="M173.5 50l1.8 1.8 3.4-3.6" stroke="#C93B1D" stroke-width="1.2"/>
+              <text x="84" y="22" text-anchor="middle" font-size="8" font-family="IBM Plex Mono, monospace" fill="currentColor">apply → review → exec → audit</text>
+            </svg>
+            <figcaption>预检 · 执行锁 · 回滚 · 审计</figcaption>
+          </figure>
+        </div>
+        <div class="spread__cols">
+          <div>
+            <h4>问题</h4>
+            <p>生产库如果允许人直连改数据，出了问题很难追溯，也很难回滚。需要一套管控平台，让变更走完整的「申请、多级审批、受控执行、失败回滚、全链路审计」，把危险操作挡在执行之前。</p>
           </div>
-          <h4>问题</h4>
-          <p>要做一套 Web 和小程序都能用的采集 SDK，并接到分析后台。实际接入时有三个常见麻烦：</p>
-          <ol>
-            <li>用户关掉页面或切到后台时，最后一批事件来不及发出去，数据会丢。</li>
-            <li>每个事件都单独请求的话，容易在短时间打出请求风暴，既影响页面，也给服务端压力。</li>
-            <li>业务侧同时有 Vue 2、Vue 3 和 React，如果每种框架都要单独改一套接入方式，成本会很快叠上去。</li>
-          </ol>
-          <h4>我做了什么</h4>
-          <p>上报可靠性上，我用 <code>visibilitychange</code> 搭配 <code>sendBeacon</code> 做关页和切后台兜底，并在本地维护队列，失败后重试。这样卸载过程不再完全依赖一个可能被浏览器取消的普通请求。</p>
-          <p>在频率上，事件会先在本地合并，再批量上报，降低请求次数。</p>
-          <p>在工程上，SDK 保持单运行时依赖，压缩后的产物是 73 KB，同时输出 UMD / ESM / AMD，方便不同构建工具接入。我还提供了 Vue 2、Vue 3 和 React 的接入示例，并用 Jest 保证发布前可以回归。</p>
-          <div class="highlight">
-            <p>这不是一个「会发请求的工具函数」，而是一套要从卸载、重试、体积和多框架接入一起考虑的基础设施。73 KB 是压缩产物的体积；如后续有公开 Demo，会用一个更小的可运行示例来说明同类思路。</p>
+          <div>
+            <h4>我做了什么</h4>
+            <p>我从 0 到 1 独立完成库表设计、RBAC、后端 API 和管理台，并上线了首版。</p>
+            <p>执行必须在 Flowable 审批通过之后才能发生。执行前会做 SQL 预检：拦截危险语句，并检查影响行数是否超过阈值。执行过程用 Redis 加执行锁，防止同一变更被重复跑。如果执行失败，会关联事先准备的回滚脚本。整条链路留痕，并且可以按条件检索审计记录。</p>
+            <p>和样品申领平台相比，这里同样用到了工作流，但重点不同：前者解决的是业务流转和并发占用，后者解决的是「谁能改生产数据、改了什么、失败了如何收回去」。</p>
           </div>
-        </article>
+        </div>
+        <aside class="spread__note">
+          <p>希望被看到的，是能独立把一个有安全边界的管控系统做完并上线，而不是只做审批流的界面。</p>
+        </aside>
+      </article>
 
-        <article class="case" id="case-h5">
-          <h3>4. 活动型 H5（礼品申领）</h3>
-          <div class="meta">
-            <span>2024.11 – 2026.02</span>
-            <span>前端负责人，独立交付</span>
+      <article class="spread" id="case-sdk" data-reveal>
+        <div class="spread__top">
+          <p class="spread__no" aria-hidden="true">03</p>
+          <div class="spread__titleblock">
+            <h3>双端埋点 SDK 与分析后台</h3>
+            <p class="spread__meta"><span>前端开发（SDK 负责人），从 0 到 1</span></p>
+            <ul class="tags" aria-label="技术栈">
+              <li>Rollup</li><li>Jest</li><li>Vue 2</li><li>Vue 3</li><li>React</li>
+            </ul>
           </div>
-          <div class="stack">
-            <span>Nuxt 3</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vant</span><span>Vitest</span><span>Docker</span><span>CSRF / 安全头</span>
+          <figure class="motif" aria-hidden="true">
+            <svg viewBox="0 0 220 140" fill="none">
+              <circle cx="56" cy="72" r="10" fill="#C93B1D"/>
+              <circle cx="56" cy="72" r="24" stroke="#C93B1D" stroke-width="1.2" opacity=".7"/>
+              <circle cx="56" cy="72" r="40" stroke="currentColor" stroke-width="1.1" opacity=".35"/>
+              <circle cx="56" cy="72" r="56" stroke="currentColor" stroke-width="1" opacity=".2"/>
+              <rect x="128" y="36" width="14" height="68" stroke="currentColor" stroke-width="1.1"/>
+              <rect x="148" y="52" width="14" height="52" stroke="currentColor" stroke-width="1.1"/>
+              <rect x="168" y="44" width="14" height="60" stroke="currentColor" stroke-width="1.1"/>
+              <rect x="188" y="60" width="14" height="44" stroke="#C93B1D" stroke-width="1.3"/>
+              <path d="M70 72h50" stroke="currentColor" stroke-width="1.1" stroke-dasharray="3 3" opacity=".5"/>
+              <text x="160" y="122" text-anchor="middle" font-size="8" font-family="IBM Plex Mono, monospace" fill="currentColor">batch · beacon</text>
+            </svg>
+            <figcaption>关页兜底 · 批量上报 · 多框架</figcaption>
+          </figure>
+        </div>
+        <div class="spread__cols">
+          <div>
+            <h4>问题</h4>
+            <p>要做一套 Web 和小程序都能用的采集 SDK，并接到分析后台。实际接入时有三个常见麻烦：</p>
+            <ol>
+              <li>用户关掉页面或切到后台时，最后一批事件来不及发出去，数据会丢。</li>
+              <li>每个事件都单独请求的话，容易在短时间打出请求风暴，既影响页面，也给服务端压力。</li>
+              <li>业务侧同时有 Vue 2、Vue 3 和 React，如果每种框架都要单独改一套接入方式，成本会很快叠上去。</li>
+            </ol>
           </div>
-          <h4>问题</h4>
-          <p>这是一个活动型 H5：周期短、峰值高，用户网络环境不稳定。既要把移动端首屏做出来，也要有基础的安全防护，不能因为赶工就把 CSRF 和安全头留到上线以后。</p>
-          <h4>我做了什么</h4>
-          <p>我负责前端架构和全量业务开发，完成核心状态流转，并让页面在活动峰值下保持稳定。为了首屏，使用 Nuxt 3 的 SSR，再按路由拆分，避免把整站脚本一次性打到移动端。安全方面接入了 CSRF 防护和安全头，并用容器化 CI 把构建和发布固定下来。</p>
-          <p>因为这是客户活动页，不适合公开演示，也不适合放带品牌信息的截图。面试时我可以讲 SSR 和路由拆分怎么服务弱网首屏，以及活动页里哪些安全项必须在上线前就加上。</p>
-          <div class="highlight">
-            <p>希望被看到的，是能在很紧的周期里，仍然把性能和安全一起交付，而不是只追活动功能本身。</p>
+          <div>
+            <h4>我做了什么</h4>
+            <p>上报可靠性上，我用 <code>visibilitychange</code> 搭配 <code>sendBeacon</code> 做关页和切后台兜底，并在本地维护队列，失败后重试。这样卸载过程不再完全依赖一个可能被浏览器取消的普通请求。</p>
+            <p>在频率上，事件会先在本地合并，再批量上报，降低请求次数。</p>
+            <p>在工程上，SDK 保持单运行时依赖，压缩后的产物是 73 KB，同时输出 UMD / ESM / AMD，方便不同构建工具接入。我还提供了 Vue 2、Vue 3 和 React 的接入示例，并用 Jest 保证发布前可以回归。</p>
           </div>
-        </article>
+        </div>
+        <aside class="spread__note">
+          <p>这不是一个「会发请求的工具函数」，而是一套要从卸载、重试、体积和多框架接入一起考虑的基础设施。73 KB 是压缩产物的体积；如后续有公开 Demo，会用一个更小的可运行示例来说明同类思路。</p>
+        </aside>
+      </article>
 
-        <article class="case" id="case-bi">
-          <h3>5. 数据可视化中台</h3>
-          <div class="meta">
-            <span>前端负责人 / 核心开发</span>
+      <article class="spread" id="case-h5" data-reveal>
+        <div class="spread__top">
+          <p class="spread__no" aria-hidden="true">04</p>
+          <div class="spread__titleblock">
+            <h3>活动型 H5（礼品申领）</h3>
+            <p class="spread__meta"><time>2024.11 – 2026.02</time><span>前端负责人，独立交付</span></p>
+            <ul class="tags" aria-label="技术栈">
+              <li>Nuxt 3</li><li>TypeScript</li><li>Tailwind CSS</li><li>Vant</li><li>Vitest</li><li>Docker</li><li>CSRF / 安全头</li>
+            </ul>
           </div>
-          <div class="stack">
-            <span>Vue 3</span><span>React</span><span>Ant Design Vue</span><span>ECharts</span><span>虚拟列表</span><span>Web Worker</span>
+          <figure class="motif" aria-hidden="true">
+            <svg viewBox="0 0 220 140" fill="none">
+              <rect x="30" y="24" width="70" height="92" rx="4" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M40 40h50M40 52h38M40 64h44" stroke="currentColor" stroke-width="1" opacity=".45"/>
+              <path d="M100 48h28" stroke="currentColor" stroke-width="1.1" opacity=".4"/>
+              <path d="M128 36v56" stroke="currentColor" stroke-width="1.1"/>
+              <path d="M128 48h36M128 72h36M128 96h24" stroke="currentColor" stroke-width="1.1"/>
+              <circle cx="128" cy="48" r="3.5" fill="#C93B1D"/>
+              <circle cx="128" cy="72" r="3.5" stroke="currentColor" stroke-width="1.1"/>
+              <circle cx="128" cy="96" r="3.5" stroke="currentColor" stroke-width="1.1"/>
+              <text x="176" y="52" font-size="8" font-family="IBM Plex Mono, monospace" fill="currentColor">SSR</text>
+              <text x="176" y="76" font-size="8" font-family="IBM Plex Mono, monospace" fill="currentColor">route</text>
+              <text x="176" y="100" font-size="8" font-family="IBM Plex Mono, monospace" fill="currentColor">chunk</text>
+            </svg>
+            <figcaption>SSR · 路由拆分 · 安全头</figcaption>
+          </figure>
+        </div>
+        <div class="spread__cols">
+          <div>
+            <h4>问题</h4>
+            <p>这是一个活动型 H5：周期短、峰值高，用户网络环境不稳定。既要把移动端首屏做出来，也要有基础的安全防护，不能因为赶工就把 CSRF 和安全头留到上线以后。</p>
           </div>
-          <h4>问题</h4>
-          <p>可视化产品如果每个项目各自包一套图表，主题、交互和体积会很快分叉。到了低代码 BI 场景，还要面对另外两个问题：业务人员希望拖拽就能生成多种图表，并且能下钻联动；数据量变大以后，主线程上的渲染和计算会明显卡顿。</p>
-          <h4>我做了什么</h4>
-          <p>在中台这一侧，我独立搭建过 Vue 3 + Ant Design Vue + ECharts 的图表中台，把常用图表组件和主题统一起来，并用按需加载和 gzip 控制体积，避免业务项目把整包图表库都打进去。</p>
-          <p>在低代码 BI 这一侧，我参与的产品支持拖拽生成 20+ 种图表，并支持下钻联动。为了大数据量下的流畅度，列表使用虚拟滚动，计算放到 Web Worker，避免把主线程堵死。权限可以落到按钮、行和列，而不是只有页面级开关。</p>
-          <div class="highlight">
-            <p>希望被看到的，是既做过组件和主题的统一，也处理过「数据量上来之后页面为什么会卡」这类具体问题，而不是只停在把图配出来。</p>
+          <div>
+            <h4>我做了什么</h4>
+            <p>我负责前端架构和全量业务开发，完成核心状态流转，并让页面在活动峰值下保持稳定。为了首屏，使用 Nuxt 3 的 SSR，再按路由拆分，避免把整站脚本一次性打到移动端。安全方面接入了 CSRF 防护和安全头，并用容器化 CI 把构建和发布固定下来。</p>
+            <p>因为这是客户活动页，不适合公开演示，也不适合放带品牌信息的截图。面试时我可以讲 SSR 和路由拆分怎么服务弱网首屏，以及活动页里哪些安全项必须在上线前就加上。</p>
           </div>
-        </article>
-      </section>
+        </div>
+        <aside class="spread__note">
+          <p>希望被看到的，是能在很紧的周期里，仍然把性能和安全一起交付，而不是只追活动功能本身。</p>
+        </aside>
+      </article>
 
-      <section id="experience">
+      <article class="spread" id="case-bi" data-reveal>
+        <div class="spread__top">
+          <p class="spread__no" aria-hidden="true">05</p>
+          <div class="spread__titleblock">
+            <h3>数据可视化中台</h3>
+            <p class="spread__meta"><span>前端负责人 / 核心开发</span></p>
+            <ul class="tags" aria-label="技术栈">
+              <li>Vue 3</li><li>React</li><li>Ant Design Vue</li><li>ECharts</li><li>虚拟列表</li><li>Web Worker</li>
+            </ul>
+          </div>
+          <figure class="motif" aria-hidden="true">
+            <svg viewBox="0 0 220 140" fill="none">
+              <path d="M28 108V36M28 108h164" stroke="currentColor" stroke-width="1.2"/>
+              <rect x="44" y="72" width="18" height="36" fill="currentColor" opacity=".18"/>
+              <rect x="70" y="54" width="18" height="54" fill="currentColor" opacity=".28"/>
+              <rect x="96" y="40" width="18" height="68" fill="#C93B1D" opacity=".85"/>
+              <rect x="122" y="60" width="18" height="48" fill="currentColor" opacity=".28"/>
+              <rect x="148" y="48" width="18" height="60" fill="currentColor" opacity=".18"/>
+              <path d="M44 68l26-14 26 8 26-18 26 10" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="148" cy="44" r="2.5" fill="#C93B1D"/>
+              <g opacity=".55">
+                <path d="M186 28h20M186 36h20M186 44h14M186 52h20M186 60h10" stroke="currentColor" stroke-width="1"/>
+              </g>
+              <text x="196" y="78" text-anchor="middle" font-size="7" font-family="IBM Plex Mono, monospace" fill="currentColor">virtual</text>
+              <text x="196" y="90" text-anchor="middle" font-size="7" font-family="IBM Plex Mono, monospace" fill="currentColor">worker</text>
+            </svg>
+            <figcaption>图表中台 · 下钻 · 虚拟列表</figcaption>
+          </figure>
+        </div>
+        <div class="spread__cols">
+          <div>
+            <h4>问题</h4>
+            <p>可视化产品如果每个项目各自包一套图表，主题、交互和体积会很快分叉。到了低代码 BI 场景，还要面对另外两个问题：业务人员希望拖拽就能生成多种图表，并且能下钻联动；数据量变大以后，主线程上的渲染和计算会明显卡顿。</p>
+          </div>
+          <div>
+            <h4>我做了什么</h4>
+            <p>在中台这一侧，我独立搭建过 Vue 3 + Ant Design Vue + ECharts 的图表中台，把常用图表组件和主题统一起来，并用按需加载和 gzip 控制体积，避免业务项目把整包图表库都打进去。</p>
+            <p>在低代码 BI 这一侧，我参与的产品支持拖拽生成 20+ 种图表，并支持下钻联动。为了大数据量下的流畅度，列表使用虚拟滚动，计算放到 Web Worker，避免把主线程堵死。权限可以落到按钮、行和列，而不是只有页面级开关。</p>
+          </div>
+        </div>
+        <aside class="spread__note">
+          <p>希望被看到的，是既做过组件和主题的统一，也处理过「数据量上来之后页面为什么会卡」这类具体问题，而不是只停在把图配出来。</p>
+        </aside>
+      </article>
+    </section>
+
+    <section class="section" id="experience" data-reveal>
+      <header class="sec-head">
+        <p class="sec-kicker">03</p>
         <h2>工作经历</h2>
-        <p>公司名称已隐去。</p>
-        <div class="jobs">
-          <article class="job">
+        <p class="sec-lede">公司名称已隐去。</p>
+      </header>
+      <ol class="timeline">
+        <li>
+          <div class="timeline__when"><span>2024.11</span><span>—</span><span>至今</span></div>
+          <div class="timeline__body">
             <h3>全栈工程师（偏前端）</h3>
-            <div class="when">2024.11 – 至今</div>
             <p>以前端架构和中后台交付为主，同时承担核心业务的 Spring Boot 后端开发，覆盖需求澄清、方案设计、编码联调到上线维护。独立推进多个业务系统的版本迭代，负责模块拆分、接口约定、前后端联调和跨团队协作。负责线上问题定位与修复，沉淀通用组件和工程规范，并推动自动化回归进入发版流程。</p>
-          </article>
-          <article class="job">
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when"><span>2022.03</span><span>—</span><span>2024.09</span></div>
+          <div class="timeline__body">
             <h3>中级前端工程师</h3>
-            <div class="when">2022.03 – 2024.09</div>
             <p>负责数据平台与可视化类产品的前端迭代，参与需求评审、方案评估和版本交付。承担关键模块和公共能力建设（组件封装、性能优化、工程化接入），推动复杂页面在大数据量下仍然可用。也做过客户二次开发的需求与工时评估，并输出交付文档、组织技术培训。</p>
-          </article>
-          <article class="job">
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when"><span>2021.05</span><span>—</span><span>2022.03</span></div>
+          <div class="timeline__body">
             <h3>中级前端工程师</h3>
-            <div class="when">2021.05 – 2022.03</div>
             <p>配合技术经理做前端框架选型和疑难问题攻坚，参与小组组建、任务拆解和进度跟进。封装通用组件和工具库，搭建公共脚手架和开发规范。推动代码评审和模块化拆分。</p>
-          </article>
-          <article class="job">
+          </div>
+        </li>
+        <li>
+          <div class="timeline__when"><span>2018.12</span><span>—</span><span>2021.04</span></div>
+          <div class="timeline__body">
             <h3>前端开发工程师</h3>
-            <div class="when">2018.12 – 2021.04</div>
             <p>负责部门前端项目的基础搭建和雏形模块开发，参与技术选型和工程落地，与后端协作完成页面开发、升级和日常维护，并组织内部技术分享。</p>
-          </article>
-        </div>
-      </section>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-      <section id="stack">
+    <section class="section section--last" id="stack" data-reveal>
+      <header class="sec-head">
+        <p class="sec-kicker">04</p>
         <h2>技术栈</h2>
-        <div class="skills">
-          <div>
-            <h3>前端</h3>
-            <p>Vue 3 / Vue 2、React、TypeScript、Pinia / Vuex、Element Plus、Ant Design Vue、Tailwind CSS、ECharts、Vite / Webpack / Rollup、Nuxt 3 SSR、Vant</p>
-          </div>
-          <div>
-            <h3>后端</h3>
-            <p>Java 17、Spring Boot、MyBatis-Plus、Flowable、MySQL、Redis、RESTful API、JWT / RBAC</p>
-          </div>
-          <div>
-            <h3>工程与质量</h3>
-            <p>Docker、CI/CD、Git、Playwright E2E、Vitest / Jest</p>
-          </div>
+      </header>
+      <div class="stack-index">
+        <div class="stack-row">
+          <h3>前端</h3>
+          <p>Vue 3 / Vue 2、React、TypeScript、Pinia / Vuex、Element Plus、Ant Design Vue、Tailwind CSS、ECharts、Vite / Webpack / Rollup、Nuxt 3 SSR、Vant</p>
         </div>
-      </section>
+        <div class="stack-row">
+          <h3>后端</h3>
+          <p>Java 17、Spring Boot、MyBatis-Plus、Flowable、MySQL、Redis、RESTful API、JWT / RBAC</p>
+        </div>
+        <div class="stack-row">
+          <h3>工程与质量</h3>
+          <p>Docker、CI/CD、Git、Playwright E2E、Vitest / Jest</p>
+        </div>
+      </div>
+      <p class="closing">暂不提供私有仓库地址或未脱敏截图。如需简历，或希望把某一个案例展开到接口设计和关键实现，可以通过 GitHub 联系。</p>
+    </section>
+  </main>
 
-      <p class="note">暂不提供私有仓库地址或未脱敏截图。如需简历，或希望把某一个案例展开到接口设计和关键实现，可以通过 GitHub 联系。</p>
-    </main>
+  <footer class="site-foot">
+    <div class="site-foot__inner">
+      <p>Kimi Yang</p>
+      <p><a href="https://github.com/462937186">github.com/462937186</a></p>
+    </div>
+  </footer>
 
-    <footer>
-      <p>Kimi Yang · <a href="https://github.com/462937186">github.com/462937186</a></p>
-    </footer>
-  </div>
+  <script src="script.js" defer></script>
 </body>
 </html>
